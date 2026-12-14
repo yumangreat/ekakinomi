@@ -1,0 +1,8 @@
+{
+  "name": "MyPaint",
+  "short_name": "MyPaint",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#2b2d31",
+  "theme_color": "#2b2d31"
+}
