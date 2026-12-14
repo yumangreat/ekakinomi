@@ -1,0 +1,6 @@
+# パッチ適用ツールの自動バックアップ＆一時ファイル
+.patch_backups/
+patch*.json
+*.patch.json
+.DS_Store
+Thumbs.db
